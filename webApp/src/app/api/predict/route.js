@@ -85,6 +85,7 @@ export async function POST(request) {
   }
 }
 
-// Vercel: allow up to 10 MB uploads and 30 s timeout
+// Route Segment Config (App Router syntax)
+// Gives the function up to 60 s on Vercel Pro; 10 s on Hobby (upgrade if needed)
 export const maxDuration = 60;
 export const dynamic = 'force-dynamic';
