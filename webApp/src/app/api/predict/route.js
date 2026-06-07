@@ -86,7 +86,5 @@ export async function POST(request) {
 }
 
 // Vercel: allow up to 10 MB uploads and 30 s timeout
-export const config = {
-  api: { bodyParser: false },
-  maxDuration: 30,
-};
+export const maxDuration = 60;
+export const dynamic = 'force-dynamic';
